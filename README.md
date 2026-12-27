@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>A card game where you steal your enemy's next move and hit him with it.</b><br>
-  Free for Windows.
+  Free for Windows, in early access.
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@ A new version keeps your progress.
 
 ## Found a bug?
 
-[Tell me here](https://github.com/notAnKy/play-substitute-king/issues). A screenshot and the seed of your run help a lot.
+The game is in early access: you can play all of it, but it is new and things can still change. [Report a problem here](https://github.com/notAnKy/play-substitute-king/issues/new?template=problem.yml). A screenshot and the seed of your run help a lot.
 
 ## What is in this repository
 

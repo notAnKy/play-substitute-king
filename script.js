@@ -1,4 +1,8 @@
 "use strict";
+/* Visits and loading speed, counted by Vercel. Its two scripts pick up what waits in these lists. */
+window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+
 const $ = (id) => document.getElementById(id);
 const wait = (ms) => new Promise((done) => setTimeout(done, ms));
 

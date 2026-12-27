@@ -1,0 +1,24 @@
+name: Report a problem
+description: Something is broken, unclear or unfair in the game
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what did the game do? You can drop a screenshot in here.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: At the bottom left of the main menu.
+      placeholder: 1.0.1
+    validations:
+      required: true
+  - type: input
+    id: seed
+    attributes:
+      label: Seed of your run
+      description: On the map, at the end of a run, and under History. With it I can play the same run.
+      placeholder: 00001-GYJ4W

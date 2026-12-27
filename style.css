@@ -103,6 +103,9 @@ section { padding: clamp(70px, 9vw, 140px) var(--side) 0; scroll-margin-top: cal
 .download li::marker { color: var(--gold); }
 .download b { font-weight: 400; color: var(--gold); }
 
+.early { text-align: center; }
+.early p { max-width: 36em; margin: 14px auto 0; }
+.early .button { margin-top: 28px; }
 footer { padding: 90px var(--side) 60px; color: var(--dim); font-size: 17px; text-align: center; }
 footer p { margin-top: 8px; }
 
