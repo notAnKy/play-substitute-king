@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Substitute King: a card game where you steal the enemy's move</title>
+<meta name="description" content="A free roguelike deckbuilder for Windows. Take the number out of your enemy's attack, write it on your own card, and hit back with it.">
+<meta name="theme-color" content="#0e0816">
+<link rel="canonical" href="https://play-substitute-king.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Substitute King">
+<meta property="og:description" content="Steal your enemy's next move and hit him with it. Free for Windows.">
+<meta property="og:url" content="https://play-substitute-king.vercel.app/">
+<meta property="og:image" content="https://play-substitute-king.vercel.app/pictures/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="pictures/icon-180.png">
+<link rel="preload" href="fonts/gate.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="stage">
+  <img class="stage-place" src="pictures/world_gate_1.webp" srcset="pictures/world_gate_1_small.webp 960w, pictures/world_gate_1.webp 1920w" sizes="(max-aspect-ratio: 12/5) 240vh, 100vw" width="1920" height="800" alt="">
+  <h1 class="logo"><img src="pictures/logo.webp" width="1417" height="812" alt="The Substitute King" fetchpriority="high"></h1>
+  <img class="stage-king breathe" src="pictures/stand_in_idle.webp" width="732" height="803" alt="The Stand-In, a small man under a crown that is much too big">
+  <img class="stage-dog breathe" src="pictures/clay_hound_idle.webp" width="673" height="466" alt="A clay dog with its tail on fire">
+  <nav class="banner" aria-label="Main menu">
+    <a href="#download">Download</a>
+    <a href="#trick">Try the trick</a>
+    <a href="#trailer">Trailer</a>
+    <a href="#gates">The gates</a>
+    <a href="#heroes">Heroes</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="pitch">
+  <p class="pitch-line">A card game where you steal your enemy’s next move and hit him with it.</p>
+  <div class="pitch-do">
+    <a class="button" href="#download">Download for free</a>
+    <p>Windows 10 and 11, 121 MB</p>
+  </div>
+</section>
+
+<section class="trick" id="trick" aria-labelledby="trick-title">
+  <div class="words">
+    <h2 id="trick-title">He wants to hit you for 73</h2>
+    <p>You have 60 health. Every enemy shows its next move, and once per turn you may trade one part of it for a part of yours. Go on, try it.</p>
+  </div>
+
+  <div class="fight" id="fight">
+    <p class="fight-say" id="say" role="status">Click the 73 above his head.</p>
+
+    <div class="fighter me">
+      <img id="me" src="pictures/stand_in_idle.webp" width="732" height="803" alt="You">
+      <div class="health"><i id="my-bar"></i><b id="my-hp">60 / 60</b></div>
+    </div>
+
+    <div class="fighter foe">
+      <div class="move" id="move">
+        <img src="pictures/icon_strike.webp" width="96" height="96" alt="Attacks you for">
+        <button class="number" id="his" type="button" aria-label="His number, 73">73</button>
+      </div>
+      <img id="foe" src="pictures/first_stand_in_idle.webp" width="831" height="980" alt="The First Stand-In, the first boss">
+      <div class="health"><i id="his-bar"></i><b id="his-hp">73 / 525</b></div>
+    </div>
+
+    <div class="pow" id="pow" aria-hidden="true"><span></span></div>
+
+    <div class="table">
+      <div class="card" id="card">
+        <button class="card-play" id="play" type="button" aria-label="Play the card Strike">
+          <span class="card-name">Strike</span>
+          <img src="pictures/card_strike.webp" width="440" height="264" alt="">
+          <span class="card-text">Deal <b id="card-says">6</b> damage.</span>
+        </button>
+        <button class="number" id="mine" type="button" aria-label="The number on your card, 6">6</button>
+      </div>
+      <button class="button" id="end" type="button">End turn</button>
+    </div>
+  </div>
+</section>
+
+<section class="trailer" id="trailer" aria-labelledby="trailer-title">
+  <h2 id="trailer-title">See it move</h2>
+  <video controls playsinline preload="none" poster="pictures/poster.webp" width="1600" height="900">
+    <source src="trailer.mp4" type="video/mp4">
+    Your browser cannot play this video. <a href="trailer.mp4">Download the trailer</a> instead.
+  </video>
+</section>
+
+<section class="story" aria-labelledby="story-title">
+  <img src="pictures/geshti_idle.webp" width="359" height="810" loading="lazy" alt="Geshti, the scribe of the dead, with pens in her hair">
+  <div class="words">
+    <h2 id="story-title">On paper, you never died</h2>
+    <p>When the sun goes dark, the king must die. So the palace puts a nobody on the throne for a few days, and kills him instead. That nobody is you.</p>
+    <p>But Geshti, the scribe of the dead, wrote down the king’s name and not yours. Each time you fall, you wake up at her desk and climb again. The people down there remember how you died. They have opinions about it.</p>
+    <p class="quiet">Substitute kings were real. Ancient Mesopotamia did this when there was an eclipse.</p>
+  </div>
+</section>
+
+<section class="gates" id="gates" aria-labelledby="gates-title">
+  <div class="words">
+    <h2 id="gates-title">Four gates, one life</h2>
+    <p>A run goes through all four. If you fall, you start at the first one again. The story goes on, and so do the things you unlocked.</p>
+  </div>
+  <div class="road" role="tablist" aria-label="The gates">
+    <button role="tab" type="button" data-gate="palace" aria-controls="place" aria-selected="true"><b>1</b> The Palace of Dust</button>
+    <button role="tab" type="button" data-gate="river" aria-controls="place" aria-selected="false" tabindex="-1"><b>2</b> The River Harbour</button>
+    <button role="tab" type="button" data-gate="market" aria-controls="place" aria-selected="false" tabindex="-1"><b>2</b> or the Night Market</button>
+    <button role="tab" type="button" data-gate="garden" aria-controls="place" aria-selected="false" tabindex="-1"><b>3</b> The Farmer’s Garden</button>
+    <button role="tab" type="button" data-gate="songs" aria-controls="place" aria-selected="false" tabindex="-1"><b>4</b> The House of Songs</button>
+  </div>
+  <div class="place" id="place" role="tabpanel" aria-live="polite">
+    <img class="place-back" id="place-back" src="pictures/world_gate_1.webp" width="1920" height="800" loading="lazy" alt="">
+    <img class="place-boss" id="place-boss" src="pictures/first_stand_in_idle.webp" width="831" height="980" loading="lazy" alt="The First Stand-In">
+    <blockquote id="place-quote">You sat on my chair.</blockquote>
+    <div class="place-words">
+      <h3 id="place-name">The First Stand-In</h3>
+      <p id="place-text">They sat on the king’s chair before you. They take numbers too, and give them back as a hit.</p>
+    </div>
+  </div>
+</section>
+
+<section class="heroes" id="heroes" aria-labelledby="heroes-title">
+  <h2 id="heroes-title">Three people who should not be king</h2>
+  <ul>
+    <li class="hero-king">
+      <img src="pictures/stand_in_idle.webp" width="732" height="803" loading="lazy" alt="">
+      <h3>The Stand-In</h3>
+      <p>Gives away small numbers and takes big ones.</p>
+      <p class="quiet">Yours from the start.</p>
+    </li>
+    <li class="hero-kuba">
+      <img src="pictures/kuba_idle.webp" width="654" height="679" loading="lazy" alt="">
+      <h3>Kuba</h3>
+      <p>Tavern keeper. Lets her numbers grow like beer, pours them out to enemies, then asks for the money.</p>
+      <p class="quiet">Beat the first boss once.</p>
+    </li>
+    <li class="hero-ilulu">
+      <img src="pictures/ilulu_idle.webp" width="575" height="846" loading="lazy" alt="">
+      <h3>Ilulu</h3>
+      <p>Forger. What he writes on a card stays there for the whole fight.</p>
+      <p class="quiet">Beat the Borrowed Queen once.</p>
+    </li>
+  </ul>
+</section>
+
+<section class="runs" aria-labelledby="runs-title">
+  <div class="words">
+    <h2 id="runs-title">No two runs are the same</h2>
+    <ul>
+      <li>Over 180 cards, 80 relics and 10 weapons</li>
+      <li>36 powers from gods, and two gods together make a stronger one</li>
+      <li>Fire, Plague, Thunder and Frost, but only two of them in each run</li>
+      <li>Over 40 enemies and 33 strange meetings</li>
+      <li>20 levels that unlock new things, even when you lose</li>
+      <li>8 harder levels for when you win too often</li>
+      <li>Seeds, so a friend can play exactly your run</li>
+    </ul>
+  </div>
+  <div class="shots">
+    <figure><img src="pictures/gods.webp" width="1200" height="675" loading="lazy" alt="Three powers offered by a god"><figcaption>Gods offer you power</figcaption></figure>
+    <figure><img src="pictures/shop.webp" width="1200" height="675" loading="lazy" alt="A shop with cards, relics and clay tablets"><figcaption>A shop where everything fell off a dead person</figcaption></figure>
+    <figure><img src="pictures/stars.webp" width="1200" height="675" loading="lazy" alt="Three stars to choose from"><figcaption>The star you follow decides which cards you meet</figcaption></figure>
+  </div>
+</section>
+
+<section class="download" id="download" aria-labelledby="download-title">
+  <div class="download-board">
+    <h2 id="download-title">Take the throne</h2>
+    <p>The whole game is free. No ads, no account, nothing to install.</p>
+    <div class="download-do">
+      <a class="button big" href="https://github.com/notAnKy/play-substitute-king/releases/latest/download/TheSubstituteKing-windows.zip">Download from GitHub</a>
+      <!-- ITCH: when the itch.io page is online, use this line instead of the next one:
+      <a class="button big" href="https://notanky.itch.io/the-substitute-king">Get it on itch.io</a> -->
+      <span class="soon">Soon on itch.io</span>
+    </div>
+    <p class="quiet">Version 1.0.0, 121 MB zip, for 64-bit Windows 10 and 11. Mouse, keyboard or controller.</p>
+    <ol>
+      <li>Open the zip and take out <b>TheSubstituteKing.exe</b>.</li>
+      <li>Double-click it.</li>
+      <li>Windows may say it protected your PC, because small free games are not signed. Click <b>More info</b>, then <b>Run anyway</b>.</li>
+    </ol>
+    <p class="quiet"><a href="https://github.com/notAnKy/play-substitute-king/releases">All versions and what changed</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 notAnKy. All rights reserved. You may play the game for free, share the link and make videos of it.</p>
+  <p>Made with the Godot Engine. Code, pictures, sounds and music were made for this game with the help of AI tools.</p>
+  <p><a href="https://github.com/notAnKy/play-substitute-king/issues">Found a bug? Tell me here</a></p>
+</footer>
+</body>
+</html>
