@@ -12,6 +12,8 @@
 <p align="center">
   <a href="https://github.com/notAnKy/play-substitute-king/releases/latest/download/TheSubstituteKing-windows.zip"><b>Download the game</b></a>
   &nbsp;|&nbsp;
+  <a href="https://notanky.itch.io/the-substitute-king"><b>itch.io</b></a>
+  &nbsp;|&nbsp;
   <a href="https://play-substitute-king.vercel.app"><b>Website and trailer</b></a>
 </p>
 
